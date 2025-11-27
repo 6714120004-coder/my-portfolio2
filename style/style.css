@@ -1,0 +1,598 @@
+/* ===================== */
+/* CYBERPUNK / SCI-FI THEME */
+/* ===================== */
+:root {
+  --bg-main: #0a0f1f;
+  --bg-secondary: #11172a;
+  --neon-pink: #ff009d;
+  --neon-blue: #00eaff;
+  --neon-purple: #8a2be2;
+  --text-light: #e0e0e0;
+  --card-bg: #1b233a;
+  --glow: 0 0 10px rgba(0, 234, 255, 0.6), 0 0 20px rgba(255, 0, 157, 0.4);
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--neon-blue);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+/* ===================== */
+/* HEADER */
+/* ===================== */
+header {
+  background: rgba(10, 15, 31, 0.7);
+  backdrop-filter: blur(8px);
+  padding: 15px 0;
+  border-bottom: 2px solid var(--neon-blue);
+  box-shadow: var(--glow);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo h1 {
+  font-size: 1.7rem;
+  color: var(--neon-pink);
+  text-shadow: var(--glow);
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  padding: 8px 15px;
+  border: 1px solid var(--neon-blue);
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: var(--neon-blue);
+  color: #000;
+  box-shadow: var(--glow);
+}
+
+/* ===================== */
+/* HERO SECTION */
+/* ===================== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #0a0f1f 0%, #11172a 100%);
+  gap: 20px;
+  border-bottom: 1px solid var(--neon-purple);
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  color: var(--neon-blue);
+  text-shadow: var(--glow);
+  margin-bottom: 15px;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: var(--neon-pink);
+  color: #000;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: var(--glow);
+  transition: 0.3s;
+}
+
+.cta-button:hover {
+  background: var(--neon-blue);
+}
+
+/* ===================== */
+/* SKILL CARDS */
+/* ===================== */
+.skills-preview {
+  padding: 50px 20px;
+  background: var(--bg-secondary);
+}
+
+.skills-preview h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--neon-purple);
+  text-shadow: var(--glow);
+  margin-bottom: 30px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.skill-card {
+  width: 260px;
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--neon-blue);
+  box-shadow: var(--glow);
+  transition: 0.3s;
+  text-align: center;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+footer {
+  margin-top: 40px;
+  background: #0b0f1c;
+  padding: 20px 0;
+  text-align: center;
+  color: var(--neon-blue);
+  border-top: 2px solid var(--neon-pink);
+}
+
+footer .social-links a {
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+footer .social-links a:hover {
+  color: var(--neon-pink);
+  text-shadow: var(--glow);
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+    flex-direction: column;
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+}
+
+
+
+
+/* =============================
+   Global Sci-Fi + Nature Theme
+============================= */
+body {
+  background: linear-gradient(135deg, #0e1a1f, #032b35, #0f1f18);
+  background-attachment: fixed;
+  color: #e6fff2;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2 {
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(0,255,180,0.5);
+}
+
+/* =============================
+      Header Navigation
+============================= */
+header {
+  background: rgba(0, 20, 15, 0.6);
+  backdrop-filter: blur(8px);
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(0,255,180,0.3);
+}
+nav {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+nav .logo h1 {
+  color: #7efcd6;
+  font-size: 24px;
+  text-shadow: 0 0 10px rgba(0,255,200,0.9);
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #d9fff5;
+  font-size: 16px;
+  transition: 0.25s;
+}
+nav ul li a:hover,
+nav ul li a.active {
+  color: #00ffbf;
+  text-shadow: 0 0 8px rgba(0,255,200,0.8);
+}
+
+/* =============================
+        Project Grid
+============================= */
+.projects-grid {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 35px;
+}
+
+.project-card {
+  background: rgba(0, 30, 22, 0.5);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(0,255,180,0.2);
+  box-shadow: 0 0 20px rgba(0,255,160,0.1);
+  transition: 0.35s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Holo glow effect */
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,255,200,0.15), transparent 60%);
+  pointer-events: none;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 25px rgba(0,255,200,0.25);
+}
+
+.project-card img {
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 0 12px rgba(0,255,200,0.2);
+}
+
+.project-info h2 {
+  margin-top: 15px;
+  color: #9fffe4;
+}
+
+.project-links a {
+  display: inline-block;
+  margin-right: 12px;
+  padding: 8px 15px;
+  font-size: 14px;
+  background: rgba(0,255,200,0.15);
+  border: 1px solid rgba(0,255,200,0.3);
+  border-radius: 10px;
+  color: #cffff0;
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+.project-links a:hover {
+  background: rgba(0,255,200,0.3);
+  border-color: #00ffbf;
+  box-shadow: 0 0 12px rgba(0,255,200,0.5);
+}
+
+/* =============================
+            Footer
+============================= */
+footer {
+  margin-top: 40px;
+  padding: 25px 0;
+  background: rgba(0, 20, 15, 0.7);
+  border-top: 1px solid rgba(0,255,180,0.25);
+  text-align: center;
+  color: #baffea;
+}
+
+footer .social-links a {
+  color: #9fffe4;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+footer .social-links a:hover {
+  color: #00ffbf;
+  text-shadow: 0 0 10px rgba(0,255,200,0.8);
+}
+
+
+/* ABOUT PAGE */
+.about-header {
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+.about-subtext {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #666;
+}
+
+.about-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.about-image img {
+  width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.about-content h2 {
+  margin-bottom: 10px;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.skills-list li {
+  margin-bottom: 5px;
+  padding-left: 15px;
+  border-left: 4px solid #333;
+}
+
+.about-extra {
+  margin-top: 50px;
+  padding-bottom: 60px;
+}
+
+.interest-box p {
+  background: #f3f3f3;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+/* อ่านง่ายขึ้น */
+.readable-text {
+  line-height: 1.7;            /* ระยะห่างบรรทัด */
+  font-size: 1.05rem;          /* ขนาดตัวหนังสือใหญ่ขึ้นเล็กน้อย */
+  color: #333;                 /* ตัวหนังสือเข้มอ่านชัด */
+}
+
+.readable-text p {
+  margin-bottom: 18px;         /* ระยะย่อหน้า */
+}
+
+/* ย่อหน้า header */
+.about-subtext {
+  max-width: 750px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  margin-top: 10px;
+}
+
+/* ควบคุมความกว้าง content ให้ไม่ยาวเกิน */
+.about-content {
+  max-width: 600px;
+}
+
+.skills-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* ================================
+   ปรับให้ตัวหนังสืออ่านง่ายขึ้น
+================================ */
+main {
+  max-width: 900px;        /* จำกัดความกว้างเพื่อให้อ่านง่าย */
+  margin: 0 auto;          /* จัดกลางหน้า */
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;     /* ระยะห่างแต่ละ Section */
+}
+
+/* ระยะห่างบรรทัดและย่อหน้า */
+section p,
+section li,
+section td,
+section th {
+  line-height: 1.75;
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* หัวข้อให้โดดเด่น */
+h1, h2, h3 {
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.about-intro p {
+  max-width: 750px;
+}
+
+/* ตารางให้อ่านง่ายขึ้น */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 1.03rem;
+}
+
+table th,
+table td {
+  padding: 12px 10px;
+  border: 1px solid rgba(0,0,0,0.2);
+}
+
+table th {
+  background: #f2f2f2;
+}
+
+/* รายการ bullet */
+ul, ol {
+  padding-left: 25px;
+}
+
+/* ให้ layout ดูโปรมากขึ้น */
+.education-item,
+.skill-category {
+  margin-bottom: 20px;
+}
+
+/* สีตัวหนังสือ */
+strong {
+  color: #222;
+}
+
+h1, h2, h3 {
+  color: #ffffff;
+}
+
+h1, h2, h3, h4 {
+  color: #ffffff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* ตัวหนังสือย่อหน้า รายการ ตาราง */
+p, li, td, th, caption, small, strong, em, mark {
+  color: #ffffff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+}
+
+/* ตาราง */
+table {
+  color: #ffffff;
+}
+
+table th, table td {
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* ลิงก์ */
+a {
+  color: #ffdd57;
+}
+
+a:hover {
+  color: #ffe699;
+}
+
+h1, h2, h3, h4 {
+  color: #66ccff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* ข้อความธรรมดา */
+p, li, td, th, caption, small, strong, em, mark {
+  color: #66ccff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+}
+
+/* ตาราง */
+table {
+  color: #66ccff;
+}
+
+table th, table td {
+  border: 1px solid rgba(102, 204, 255, 0.6);
+}
+
+/* ลิงก์ */
+a {
+  color: #66ccff;
+}
+a:hover {
+  color: #99ddff;
+}
+
+/* ---- ปรับสีข้อความส่วนเนื้อหาในหน้า About ให้ชัดขึ้น ---- */
+
+/* เปลี่ยนสีข้อความทั่วไป */
+.about-intro p,
+.education p,
+.skills p,
+.skill-category ul li,
+.interests p,
+.interests li {
+  color: #66ccff;
+}
+
+/* เปลี่ยนสีหัวข้อ */
+.about-intro h1,
+.education h2, .education h3,
+.skills h2, .skills h3,
+.interests h2 {
+  color: #66ccff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+
+/* ตารางทักษะ */
+.skills-table h2,
+.skills-table caption,
+.skills-table table,
+.skills-table th,
+.skills-table td {
+  color: #66ccff;
+  border-color: rgba(102, 204, 255, 0.4);
+}
+
+/* Mark (ไฮไลต์) ให้เปลี่ยนสีข้อความภายใน */
+mark {
+  background-color: rgba(255,255,255,0.15);
+  color: #66ccff;
+}
+
